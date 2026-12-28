@@ -75,7 +75,7 @@ I am Zongqian Li, a PhD student in Natural Language Processing at Cambridge. I a
 
 **[12] BayesRSI: Bayesian Recursive Self-Improvement of Long-Horizon Agents for Harness Optimization <sup>A</sup>**<br>
 &emsp;&emsp;**Zongqian Li**, Yaoyiran Li, Yaohui Guo, Ilias Leontiadis, Ming Zhang, Nigel Collier, Eugene Ie<br>
-&emsp;&emsp;**_Work in Progress_**
+&emsp;&emsp;**_Under Review_**
 
 **[11] AutoScientist-Quant: Self-Evolving Coding Agents for Automatic Research in Quantitative Investment <sup>A</sup>** [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7300218)<br>
 &emsp;&emsp;**Zongqian Li**, Yaoyiran Li, Yaohui Guo, Ming Zhang, Nigel Collier, Eugene Ie<br>
