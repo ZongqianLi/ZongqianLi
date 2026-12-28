@@ -73,8 +73,8 @@ I am Zongqian Li, a PhD student in Natural Language Processing at Cambridge. I a
 
 **Topics: Data <sup>D</sup>, Pretraining <sup>P</sup>, Finetuning <sup>F</sup>, Reinforcement Learning <sup>RL</sup>, Reasoning <sup>R</sup>, Agent <sup>A</sup>, Evaluation <sup>V</sup>, Efficiency <sup>E</sup>, Speech <sup>S</sup>**
 
-**[12] AutoScientist: Recursive Self-Improvement for Coding Agents in Long-Horizon Tasks <sup>A</sup>**<br>
-&emsp;&emsp;**Zongqian Li**, Yaoyiran Li, Yaohui Guo, Ming Zhang, Nigel Collier, Eugene Ie<br>
+**[12] BayesRSI: Bayesian Recursive Self-Improvement of Long-Horizon Agents for Harness Optimization <sup>A</sup>**<br>
+&emsp;&emsp;**Zongqian Li**, Yaoyiran Li, Yaohui Guo, Ilias Leontiadis, Ming Zhang, Nigel Collier, Eugene Ie<br>
 &emsp;&emsp;**_Work in Progress_**
 
 **[11] AutoScientist-Quant: Self-Evolving Coding Agents for Automatic Research in Quantitative Investment <sup>A</sup>** [[Paper]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7300218)<br>
