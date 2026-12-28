@@ -71,10 +71,9 @@ I am Zongqian Li, a PhD student in Natural Language Processing at Cambridge. I a
 
 ## 📝 Publications 
 
-**Topics: Data <sup>D</sup>, Pretraining <sup>P</sup>, Finetuning <sup>F</sup>, Reinforcement Learning <sup>RL</sup>, Reasoning <sup>R</sup>, Agent <sup>A</sup>, Evaluation <sup>V</sup>, Efficiency <sup>E</sup>, Speech <sup>S</sup>, World Model <sup>W</sup>**
+**Topics: Data <sup>D</sup>, Pretraining <sup>P</sup>, Finetuning <sup>F</sup>, Reinforcement Learning <sup>RL</sup>, Reasoning <sup>R</sup>, Agent <sup>A</sup>, Evaluation <sup>V</sup>, Efficiency <sup>E</sup>, Speech <sup>S</sup>, Multimodality <sup>M</sup>, Personalization <sup>U</sup>, World Model <sup>W</sup>**
 
-**[13] Imagine the User: Personal World Models for Proactive Multimodal Agents <sup>W</sup>**<br>
-&emsp;&emsp;**Zongqian Li**, Yaoyiran Li, Yaohui Guo, Ilias Leontiadis, Ming Zhang, Nigel Collier, Eugene Ie<br>
+**[13] Imagine the User: Personal World Models for Proactive Multimodal Agents <sup>M,U,W</sup>**<br>
 &emsp;&emsp;**_Work in Progress_**
 
 **[12] BayesRSI: Bayesian Recursive Self-Improvement of Long-Horizon Agents for Harness Optimization <sup>A</sup>**<br>
